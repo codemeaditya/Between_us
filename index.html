@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF1F3">
+
+  <title>A Little Something for Anu ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <div class="brand">a little surprise <span>♡</span></div>
+
+    <div class="topbar-right">
+      <span class="progress" id="progress">01 / 09</span>
+
+      <button class="music-toggle" id="musicToggle">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">OFF</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="story">
+
+    <!-- 01 HOME -->
+
+    <section class="screen active" data-screen="0">
+      <div class="home-content">
+
+        <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+
+        <div class="home-heading">
+          <span>Hey,</span>
+          <h1>Anu<span class="rose-dot">.</span></h1>
+        </div>
+
+        <p class="home-subtitle">I made something for you...</p>
+
+        <div class="home-envelope">
+          <div class="envelope-glow"></div>
+          <div class="envelope-paper">
+            <span>Just for you</span>
+            <span class="paper-heart">♡</span>
+          </div>
+          <div class="envelope-body"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">♡</div>
+        </div>
+
+        <p class="home-description">
+          Before this new year begins,<br>
+          there's a little message waiting for you.
+        </p>
+
+        <button class="cta" data-next>
+          Let's begin <span>→</span>
+        </button>
+
+        <span class="handwritten home-footer">
+          A little journey, made with care ♡
+        </span>
+
+      </div>
+    </section>
+
+
+    <!-- 02 ENVELOPE -->
+
+    <section class="screen" data-screen="1">
+      <div class="screen-content">
+
+        <span class="eyebrow">A LETTER FOR YOU</span>
+
+        <h2 class="section-heading">
+          Something is waiting<br>
+          <em>inside this letter.</em>
+        </h2>
+
+        <p class="muted-text">
+          A few words, a few feelings,<br>
+          and a little New Year surprise.
+        </p>
+
+        <button class="big-envelope" id="envelope">
+          <div class="letter-inside">
+            <span>Dear Anu,</span>
+            <span class="letter-heart">♡</span>
+          </div>
+
+          <div class="big-envelope-back"></div>
+          <div class="big-envelope-front"></div>
+          <div class="big-envelope-flap"></div>
+          <div class="big-envelope-seal">♡</div>
+        </button>
+
+        <p class="envelope-hint" id="envelopeHint">
+          Tap the envelope to open it
+        </p>
+
+        <button class="cta" id="envelopeCta">
+          Open your letter <span>♡</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- 03 SHAYARI -->
+
+    <section class="screen poem-screen" data-screen="2">
+      <div class="screen-content">
+
+        <span class="eyebrow">01 — KUCH ALFAAZ</span>
+
+        <div class="poem-card">
+          <span class="poem-decoration">“</span>
+
+          <div class="poem-lines">
+            <p>तेरी मुस्कान में कुछ ऐसी बात है,</p>
+            <p>जो मेरे हर दिन को खास बनाती है।</p>
+            <p>तू पास हो या दूर, फर्क नहीं पड़ता,</p>
+            <p>तेरी याद हर पल चेहरे पर मुस्कान लाती है।</p>
+          </div>
+
+          <span class="handwritten poem-sign">just a little thought ♡</span>
+        </div>
+
+        <button class="cta" data-next>There's more <span>→</span></button>
+      </div>
+    </section>
+
+
+    <!-- 04 SHAYARI -->
+
+    <section class="screen poem-screen" data-screen="3">
+      <div class="screen-content">
+
+        <span class="eyebrow">02 — DIL SE</span>
+
+        <div class="poem-card">
+          <span class="poem-decoration">“</span>
+
+          <div class="poem-lines">
+            <p>तुझे लिखूँ तो अल्फ़ाज़ कम पड़ जाते हैं,</p>
+            <p>तेरे बारे में सोचूँ तो लम्हे ठहर जाते हैं।</p>
+            <p>कैसे बताऊँ कितनी खास है तू,</p>
+            <p>तेरे नाम से ही चेहरे पर मुस्कान आ जाती है।</p>
+          </div>
+
+          <span class="handwritten poem-sign">written with care ♡</span>
+        </div>
+
+        <button class="cta" data-next>Keep reading <span>→</span></button>
+      </div>
+    </section>
+
+
+    <!-- 05 PHOTO GALLERY -->
+
+    <section class="screen photo-screen" data-screen="4">
+
+      <div class="photo-content">
+
+        <span class="eyebrow">A LITTLE PHOTO MOMENT</span>
+
+        <h2 class="section-heading">
+          Little moments,<br>
+          <em>beautiful memories.</em>
+        </h2>
+
+        <div class="photo-gallery">
+
+          <!-- PHOTO 1: LEFT -->
+
+          <figure class="photo-card photo-one">
+            <span class="photo-number">01</span>
+
+            <img
+              src="./anu-memory.jpg"
+              alt="A memorable moment"
+            >
+
+            <figcaption>A moment to remember ♡</figcaption>
+          </figure>
+
+
+          <!-- PHOTO 2: RIGHT -->
+
+          <figure class="photo-card photo-two">
+            <span class="photo-number">02</span>
+
+            <img
+              src="./anu-portrait.jpg"
+              alt="Anu's portrait"
+            >
+
+            <figcaption>Just you being you.</figcaption>
+          </figure>
+
+
+          <!-- PHOTO 3: COLLAGE -->
+
+          <figure class="photo-card photo-three">
+            <span class="photo-number">03</span>
+
+            <img
+              src="./anu-collage.jpg"
+              alt="A collection of memories"
+            >
+
+            <figcaption>Little moments, lovely memories ♡</figcaption>
+          </figure>
+
+        </div>
+
+        <button class="cta" data-next>
+          There's more <span>→</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- 06 SHAYARI -->
+
+    <section class="screen poem-screen" data-screen="5">
+      <div class="screen-content">
+
+        <span class="eyebrow">03 — A NEW BEGINNING</span>
+
+        <div class="poem-card">
+          <span class="poem-decoration">“</span>
+
+          <div class="poem-lines">
+            <p>नया साल आए, नई खुशियाँ लाए,</p>
+            <p>तेरे हर सपने को एक नई उड़ान दिलाए।</p>
+            <p>मेरी बस इतनी सी ख्वाहिश है इस साल,</p>
+            <p>तेरी मुस्कान कभी कम न हो, चाहे जो भी हो हाल।</p>
+          </div>
+
+          <span class="handwritten poem-sign">a wish for your year ♡</span>
+        </div>
+
+        <button class="cta" data-next>One more <span>→</span></button>
+      </div>
+    </section>
+
+
+    <!-- 07 SHAYARI -->
+
+    <section class="screen poem-screen" data-screen="6">
+      <div class="screen-content">
+
+        <span class="eyebrow">04 — ALWAYS REMEMBER</span>
+
+        <div class="poem-card">
+          <span class="poem-decoration">“</span>
+
+          <div class="poem-lines">
+            <p>साल बदलेगा, तारीखें बदलेंगी,</p>
+            <p>मौसम बदलेंगे, मुलाकातें बदलेंगी।</p>
+            <p>पर एक बात हमेशा खास रहेगी,</p>
+            <p>मेरी दुआओं में तेरी मुस्कान रहेगी।</p>
+          </div>
+
+          <span class="handwritten poem-sign">with warm wishes ♡</span>
+        </div>
+
+        <button class="cta" data-next>A little note for you <span>→</span></button>
+      </div>
+    </section>
+
+
+<!-- 08 PERSONAL LETTER -->
+
+<section class="screen" data-screen="7">
+  <div class="screen-content personal-screen">
+    
+    <span class="eyebrow">JUST FOR YOU</span>
+    
+    <div class="personal-letter">
+      
+      <span class="handwritten letter-date">January 1, 2027</span>
+      
+      <h2>Dear Anu☺️,</h2>
+      
+      <div class="letter-divider"><span>♡</span></div>
+      
+      <p>
+        Naya saal shuru ho raha hai, aur meri bas yahi
+        wish hai ki tumhara aane wala har din khushiyon,
+        beautiful moments aur countless smiles se bhara rahe.
+      </p>
+      
+      <p>
+        Humara relationship hamesha aise hi khoobsurat
+        bana rahe. Hum ek-doosre ko samajhte rahein,
+        support karte rahein aur chahe kuch bhi ho,
+        humare beech ki bonding kabhi kam na ho.
+      </p>
+      
+      <p>
+        Bas humesha aise hi saath achhe rahein,
+        aur humare is pyaare se bond ko
+        kisi ki nazar na lage. 🧿
+      </p>
+      
+      <div class="letter-signature">
+        <span>With warm wishes,</span>
+        <strong>Vatss ♡</strong>
+      </div>
+      
+    </div>
+    
+    <button class="cta" data-next>
+      One last thing <span>→</span>
+    </button>
+    
+  </div>
+</section>
+
+    <!-- 09 FINAL -->
+
+    <section class="screen final-screen" data-screen="8">
+      <div class="final-content">
+
+        <span class="eyebrow">A BRAND NEW CHAPTER</span>
+
+        <div class="final-sparkle">✧</div>
+
+        <p class="final-small">Wishing you a year full of magic</p>
+
+        <h1 class="final-title">
+          Happy New<br>
+          <em>Year 2027</em>
+        </h1>
+
+        <div class="final-divider"><span>♡</span></div>
+
+        <p class="final-message">
+          कुछ लोग साल को खूबसूरत बनाते हैं,<br>
+          और कुछ लोग पूरी ज़िंदगी को...<br>
+          तुम उन्हीं में से एक हो, Anu. ♡
+        </p>
+
+        <span class="handwritten final-sign">
+          May your year be as lovely as your smile.
+        </span>
+
+        <button class="restart-button" id="restartButton">
+          ↺ Experience it again
+        </button>
+
+        <span class="final-credit">Made with care — Aditya</span>
+
+      </div>
+    </section>
+
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="./romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
